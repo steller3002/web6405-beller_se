@@ -1,0 +1,12 @@
+{
+  "/schedule": {
+    "get": [
+      { "time": "15:00", "monday": "занято", "wednesday": "свободно", "free": 1 },
+      { "time": "17:00", "monday": "свободно", "wednesday": "свободно", "free": 2 },
+      { "time": "19:00", "monday": "занято", "wednesday": "занято", "free": 0 }
+    ]
+  },
+  "/signup": {
+    "post": { "status": "ok", "message": "Заявка принята" }
+  }
+}
